@@ -15,6 +15,14 @@
       "id": "overclocked-btn",
       "linkId": "overclocked-link",
       "url": "https://futuregames.itch.io/overclocked"
+    },
+    {
+      "title": "AFTERGLOW",
+      "video": "videos/Afterglow_Trailer_Draft2.mp4",
+      "desc": "A first-person survival game where you have to survive & collect crystals for more oxygen. You will soon realise that you are destroying the planet by collecting them. Will you save the planet or not?",
+      "id": "afterglow-btn",
+      "linkId": "afterglow-link",
+      "url": "https://nourelagha.itch.io/afterglow"
     }
   ]
 }
