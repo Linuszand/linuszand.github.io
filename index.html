@@ -56,6 +56,28 @@
     <div class="project-grid" id="project-list"></div>
 </main>
 
+<section class="project-detail-view" id="project-detail" style="display: none;">
+    <div class="project-detail-card">
+        <button id="back-to-projects" type="button">← Back to Projects</button>
+
+        <div class="project-detail-layout">
+            <div class="project-detail-left">
+                <div class="project-detail-info">
+                    <h1 id="detail-title"></h1>
+                    <p id="detail-role"></p>
+                    <p id="detail-details"></p>
+                </div>
+                <a href="#" id="detail-itch-link" rel="noopener noreferrer" target="_blank">Download the Game</a>
+            </div>
+            <div id="detail-images"></div>
+        </div>
+    </div>
+</section>
+<div class="lightbox" id="image-lightbox" style="display: none;">
+    <button id="lightbox-close" type="button">×</button>
+    <img alt="Expanded project screenshot" id="lightbox-img" src="">
+</div>
+
 <footer>
     <div class="credits">
         <p>

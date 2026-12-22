@@ -6,7 +6,24 @@
       "desc": "Dreamline is an exciting fishing game where you can play solo or in competitive mode. The goal of the game is simple – catch as many valuable fishes as possible before the dream is over, the dream being the timer, competing for the highest score.",
       "id": "dreamline-btn",
       "linkId": "dreamline-link",
-      "url": "https://shinypigeon.itch.io/dreamline"
+      "url": "https://shinypigeon.itch.io/dreamline",
+      "role": "Sound Programmer / Unity Engine",
+      "details": [
+        "I focused on enhancing the auditory feedback to support accessibility. I implemented sound effects to the boat movement, hook deployment and when a fish was caught. Furthermore, most fish received distinct sound effects upon getting caught, providing non-visual cues that make it easier for players to instantly identify their catch. I also added a UI sound effect for the main menu when choosing the game-mode, play button and restart button.",
+        "- and this is bullet point thing",
+        "- and this is bullet point thing",
+        "- and this is bullet point thing",
+        "- and this is bullet point thing",
+        "- and this is bullet point thing",
+        "This is a finisher"
+      ],
+      "images": [
+        "images/bluebanner.jpg",
+        "images/banner.jpg",
+        "images/banner.jpg",
+        "images/banner.jpg",
+        "images/banner.jpg"
+      ]
     },
     {
       "title": "OVERCLOCKED",
@@ -14,7 +31,13 @@
       "desc": "Overclocked is a fast-paced FPS (First-Person Slasher) game inspired by traditional high-octane boomer shooters. ",
       "id": "overclocked-btn",
       "linkId": "overclocked-link",
-      "url": "https://futuregames.itch.io/overclocked"
+      "url": "https://futuregames.itch.io/overclocked",
+      "role": "UI & Game Mechanics / Unity Engine",
+      "details": "TBA",
+      "images": [
+        "images/jiKVzcX.png",
+        "images/jiKVzcX.png"
+      ]
     },
     {
       "title": "AFTERGLOW",
@@ -22,7 +45,10 @@
       "desc": "A first-person survival game where you have to survive & collect crystals for more oxygen. You will soon realise that you are destroying the planet by collecting them. Will you save the planet or not?",
       "id": "afterglow-btn",
       "linkId": "afterglow-link",
-      "url": "https://nourelagha.itch.io/afterglow"
+      "url": "https://nourelagha.itch.io/afterglow",
+      "role": "Role / Engine",
+      "details": "TBA",
+      "images": []
     },
     {
       "title": "SNOWBLIND",
@@ -30,8 +56,10 @@
       "desc": "You play as a musher travelling by dogsled, trying to reach the safety of a town at the foot of the mountain. With a storm approaching, time is running out. You'll need to navigate the wilderness, keep your dogs fed, and keep your radiator fueled if you want to make it out alive.",
       "id": "musher-btn",
       "linkId": "musher-link",
-      "url": "https://futuregames.itch.io/snowblind"
+      "url": "https://futuregames.itch.io/snowblind",
+      "role": "Role / Engine",
+      "details": "TBA",
+      "images": []
     }
   ]
 }
-
